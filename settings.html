@@ -1,0 +1,949 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Settings - Study with Sarab</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- Shared app styles -->
+    <link rel="stylesheet" href="static/css/style.css">
+
+    <!-- Settings CSS -->
+    <link rel="stylesheet" href="static/css/settings.css">
+
+</head>
+
+
+<body>
+
+
+<div class="layout">
+
+
+    <!-- ==================================================
+         SIDEBAR
+    ================================================== -->
+
+    <aside class="sidebar">
+
+
+        <!-- LOGO -->
+
+        <div class="logo">
+
+            <div class="logo-icon">
+
+                <img src="images/Logo.png"
+                     alt="Study with Sarab logo">
+
+            </div>
+
+
+            <div class="logo-text">
+
+                Study with
+
+                <span>Sarab</span>
+
+            </div>
+
+        </div>
+
+
+        <!-- NAVIGATION -->
+
+        <nav class="navigation">
+
+
+            <a href="index.html"
+               class="nav-item">
+
+                <i class="fa-solid fa-house"></i>
+
+                <span>
+                    Dashboard
+                </span>
+
+            </a>
+
+
+            <a href="stud_mode.html"
+               class="nav-item">
+
+                <i class="fa-solid fa-book-open"></i>
+
+                <span>
+                    Study Mode
+                </span>
+
+            </a>
+
+
+            <a href="schedule.html"
+               class="nav-item">
+
+                <i class="fa-solid fa-bullseye"></i>
+
+                <span>
+                    Schedule
+                </span>
+
+            </a>
+
+
+            <a href="progress.html"
+               class="nav-item">
+
+                <i class="fa-solid fa-chart-simple"></i>
+
+                <span>
+                    Progress
+                </span>
+
+            </a>
+
+
+            <a href="skills.html"
+               class="nav-item">
+
+                <i class="fa-regular fa-star"></i>
+
+                <span>
+                    Skills
+                </span>
+
+            </a>
+
+
+            <a href="calendar.html"
+               class="nav-item">
+
+                <i class="fa-regular fa-calendar"></i>
+
+                <span>
+                    Calendar
+                </span>
+
+            </a>
+
+
+        </nav>
+
+
+        <!-- MOTIVATION -->
+
+        <div class="sidebar-bottom">
+
+            <div class="motivation-card">
+
+                <div class="motivation-icon">
+
+                    <i class="fa-solid fa-seedling"></i>
+
+                </div>
+
+                <p>
+
+                    Stay consistent,<br>
+                    keep leveling up!
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </aside>
+
+
+
+    <!-- ==================================================
+         MAIN
+    ================================================== -->
+
+    <main class="main">
+
+        <!-- ==================================================
+             HEADER
+        ================================================== -->
+
+        <header class="top-header">
+
+            <button class="sidebar-toggle" id="sidebar-toggle" aria-label="Toggle sidebar">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <div class="welcome">
+
+                <h1>
+                    Settings
+                </h1>
+
+                <p>
+                    Manage your account and learning preferences.
+                </p>
+
+            </div>
+
+
+            <div class="header-right">
+
+                <div class="user-menu">
+
+                    <div class="user-avatar">
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+
+                    <div class="user-info">
+                        <strong>Sarabesh</strong>
+                        <span>Student</span>
+                    </div>
+
+                    <i class="fa-solid fa-chevron-down"></i>
+
+                </div>
+
+                <div class="notification">
+
+                    <i class="fa-regular fa-bell"></i>
+
+                    <span class="notification-count">
+                        3
+                    </span>
+
+                </div>
+
+            </div>
+
+
+        </header>
+
+
+
+        <!-- ==================================================
+             SETTINGS CONTENT
+        ================================================== -->
+
+        <section class="settings-content">
+
+
+            <!-- ==================================================
+                 PROFILE
+            ================================================== -->
+
+            <div class="settings-card profile-card">
+
+
+                <div class="settings-card-header">
+
+                    <div>
+
+                        <h2>
+                            Profile
+                        </h2>
+
+                        <p>
+                            Manage your personal information.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="profile-section">
+
+
+                    <!-- PROFILE INFO -->
+
+                    <div class="profile-info">
+
+
+                        <div class="profile-avatar">
+
+                            <i class="fa-solid fa-user"></i>
+
+                        </div>
+
+
+                        <div>
+
+                            <h3>
+                                Sarabesh
+                            </h3>
+
+                            <p>
+                                Student
+                            </p>
+
+                        </div>
+
+
+                    </div>
+
+
+                    <!-- FORM -->
+
+                    <div class="profile-form">
+
+
+                        <div class="form-group">
+
+                            <label for="name">
+                                Name
+                            </label>
+
+                            <input type="text"
+                                   id="name"
+                                   value="Sarabesh">
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="email">
+                                Email
+                            </label>
+
+                            <input type="email"
+                                   id="email"
+                                   value="sarabesh@example.com">
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="role">
+                                Role
+                            </label>
+
+                            <input type="text"
+                                   id="role"
+                                   value="Student"
+                                   readonly>
+
+                        </div>
+
+
+                    </div>
+
+
+                </div>
+
+
+                <div class="card-action">
+
+                    <button class="primary-button">
+
+                        <i class="fa-solid fa-check"></i>
+
+                        Save Changes
+
+                    </button>
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- ==================================================
+                 TWO COLUMN SETTINGS
+            ================================================== -->
+
+            <div class="settings-grid">
+
+
+                <!-- ==================================================
+                     LEARNING PREFERENCES
+                ================================================== -->
+
+                <div class="settings-card">
+
+
+                    <div class="settings-card-header">
+
+                        <div>
+
+                            <h2>
+                                Learning Preferences
+                            </h2>
+
+                            <p>
+                                Customize your study routine.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="settings-form">
+
+
+                        <!-- DAILY GOAL -->
+
+                        <div class="setting-row">
+
+                            <div class="setting-label">
+
+                                <strong>
+                                    Daily Study Goal
+                                </strong>
+
+                                <span>
+                                    Set your daily learning target.
+                                </span>
+
+                            </div>
+
+
+                            <select>
+
+                                <option>
+                                    1 hour
+                                </option>
+
+                                <option selected>
+                                    2 hours
+                                </option>
+
+                                <option>
+                                    3 hours
+                                </option>
+
+                                <option>
+                                    4 hours
+                                </option>
+
+                                <option>
+                                    5 hours
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                        <!-- STUDY TIME -->
+
+                        <div class="setting-row">
+
+                            <div class="setting-label">
+
+                                <strong>
+                                    Preferred Study Time
+                                </strong>
+
+                                <span>
+                                    Choose when you prefer to study.
+                                </span>
+
+                            </div>
+
+
+                            <select>
+
+                                <option>
+                                    Morning
+                                </option>
+
+                                <option>
+                                    Afternoon
+                                </option>
+
+                                <option selected>
+                                    Evening
+                                </option>
+
+                                <option>
+                                    Night
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                        <!-- WEEKLY TARGET -->
+
+                        <div class="setting-row">
+
+                            <div class="setting-label">
+
+                                <strong>
+                                    Weekly Target
+                                </strong>
+
+                                <span>
+                                    Your weekly study target.
+                                </span>
+
+                            </div>
+
+
+                            <select>
+
+                                <option>
+                                    5 hours
+                                </option>
+
+                                <option>
+                                    7 hours
+                                </option>
+
+                                <option selected>
+                                    10 hours
+                                </option>
+
+                                <option>
+                                    15 hours
+                                </option>
+
+                                <option>
+                                    20 hours
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- ==================================================
+                     NOTIFICATIONS
+                ================================================== -->
+
+                <div class="settings-card">
+
+
+                    <div class="settings-card-header">
+
+                        <div>
+
+                            <h2>
+                                Notifications
+                            </h2>
+
+                            <p>
+                                Choose what you want to be notified about.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="settings-form">
+
+
+                        <!-- STUDY REMINDER -->
+
+                        <div class="setting-row">
+
+                            <div class="setting-label">
+
+                                <strong>
+                                    Study Reminders
+                                </strong>
+
+                                <span>
+                                    Get reminded about study sessions.
+                                </span>
+
+                            </div>
+
+
+                            <label class="switch">
+
+                                <input type="checkbox"
+                                       checked>
+
+                                <span class="slider"></span>
+
+                            </label>
+
+                        </div>
+
+
+                        <!-- DAILY GOAL -->
+
+                        <div class="setting-row">
+
+                            <div class="setting-label">
+
+                                <strong>
+                                    Goal Reminders
+                                </strong>
+
+                                <span>
+                                    Get reminded about unfinished goals.
+                                </span>
+
+                            </div>
+
+
+                            <label class="switch">
+
+                                <input type="checkbox"
+                                       checked>
+
+                                <span class="slider"></span>
+
+                            </label>
+
+                        </div>
+
+
+                        <!-- PROGRESS -->
+
+                        <div class="setting-row">
+
+                            <div class="setting-label">
+
+                                <strong>
+                                    Progress Updates
+                                </strong>
+
+                                <span>
+                                    Receive weekly progress summaries.
+                                </span>
+
+                            </div>
+
+
+                            <label class="switch">
+
+                                <input type="checkbox">
+
+                                <span class="slider"></span>
+
+                            </label>
+
+                        </div>
+
+
+                        <!-- ACHIEVEMENTS -->
+
+                        <div class="setting-row">
+
+                            <div class="setting-label">
+
+                                <strong>
+                                    Achievement Alerts
+                                </strong>
+
+                                <span>
+                                    Get notified when you complete milestones.
+                                </span>
+
+                            </div>
+
+
+                            <label class="switch">
+
+                                <input type="checkbox"
+                                       checked>
+
+                                <span class="slider"></span>
+
+                            </label>
+
+                        </div>
+
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- ==================================================
+                 APPEARANCE
+            ================================================== -->
+
+            <div class="settings-card appearance-card">
+
+
+                <div class="settings-card-header">
+
+                    <div>
+
+                        <h2>
+                            Appearance
+                        </h2>
+
+                        <p>
+                            Customize how Study with Sarab looks.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="appearance-options">
+
+
+                    <!-- LIGHT -->
+
+                    <label class="theme-option active">
+
+                           <input type="radio"
+                               name="theme"
+                               value="light"
+                               checked>
+
+                        <div class="theme-preview light-preview">
+
+                            <div class="preview-top"></div>
+
+                            <div class="preview-body">
+
+                                <div></div>
+                                <div></div>
+                                <div></div>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="theme-details">
+
+                            <strong>
+                                Light
+                            </strong>
+
+                            <span>
+                                Clean and bright
+                            </span>
+
+                        </div>
+
+
+                    </label>
+
+
+
+                    <!-- DARK -->
+
+                    <label class="theme-option">
+
+                           <input type="radio"
+                               name="theme"
+                               value="dark">
+
+                        <div class="theme-preview dark-preview">
+
+                            <div class="preview-top"></div>
+
+                            <div class="preview-body">
+
+                                <div></div>
+                                <div></div>
+                                <div></div>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="theme-details">
+
+                            <strong>
+                                Dark
+                            </strong>
+
+                            <span>
+                                Easy on the eyes
+                            </span>
+
+                        </div>
+
+
+                    </label>
+
+
+
+                    <!-- SYSTEM -->
+
+                    <label class="theme-option">
+
+                           <input type="radio"
+                               name="theme"
+                               value="system">
+
+                        <div class="theme-preview system-preview">
+
+                            <div class="preview-top"></div>
+
+                            <div class="preview-body">
+
+                                <div></div>
+                                <div></div>
+                                <div></div>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="theme-details">
+
+                            <strong>
+                                System Default
+                            </strong>
+
+                            <span>
+                                Follow device settings
+                            </span>
+
+                        </div>
+
+
+                    </label>
+
+
+                </div>
+
+            </div>
+
+
+
+            <!-- ==================================================
+                 ACCOUNT
+            ================================================== -->
+
+            <div class="settings-card account-card">
+
+
+                <div class="settings-card-header">
+
+                    <div>
+
+                        <h2>
+                            Account
+                        </h2>
+
+                        <p>
+                            Manage your account security.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="account-actions">
+
+
+                    <button class="secondary-button">
+
+                        <i class="fa-solid fa-lock"></i>
+
+                        Change Password
+
+                    </button>
+
+
+                    <a href="login.html" class="logout-button">
+
+                        <i class="fa-solid fa-right-from-bracket"></i>
+
+                        Log Out
+
+                    </a>
+
+
+                </div>
+
+            </div>
+
+
+        </section>
+
+
+
+        <!-- ==================================================
+             FOOTER
+        ================================================== -->
+
+        <footer class="footer">
+
+
+            <p>
+                © 2025 Study with Sarab. All rights reserved.
+            </p>
+
+
+            <div class="footer-links">
+
+                <a href="#">
+                    Privacy Policy
+                </a>
+
+                <a href="#">
+                    Terms of Service
+                </a>
+
+                <a href="#">
+                    Contact Us
+                </a>
+
+            </div>
+
+
+        </footer>
+
+
+    </main>
+
+
+</div>
+
+<script src="static/js/theme.js"></script>
+<script>
+    document.querySelectorAll('input[name="theme"]').forEach(function(radio) {
+        radio.addEventListener("change", function () {
+            setTheme(this.value);
+        });
+    });
+
+    // Select the saved theme
+    const savedTheme = localStorage.getItem("theme") || "light";
+    const radio = document.querySelector(`input[name="theme"][value="${savedTheme}"]`);
+    if (radio) radio.checked = true;
+</script>
+
+<script src="static/js/sidebar.js"></script>
+</body>
+
+</html>

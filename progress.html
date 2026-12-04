@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study with Sarab - Progress</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="static/css/style.css">
+    <link rel="stylesheet" href="static/css/progress.css">
+</head>
+<body>
+
+<div class="layout">
+
+    <aside class="sidebar">
+        <div class="logo">
+            <div class="logo-icon">
+                <img src="images/Logo.png" alt="Study with Sarab logo">
+            </div>
+            <div class="logo-text">
+                Study with
+                <span>Sarab</span>
+            </div>
+        </div>
+
+        <nav class="navigation">
+            <a href="index.html" class="nav-item">
+                <i class="fa-solid fa-house"></i>
+                <span>Dashboard</span>
+            </a>
+            <a href="stud_mode.html" class="nav-item">
+                <i class="fa-solid fa-book-open"></i>
+                <span>Study Mode</span>
+            </a>
+            <a href="schedule.html" class="nav-item">
+                <i class="fa-solid fa-bullseye"></i>
+                <span>Schedule</span>
+            </a>
+            <a href="progress.html" class="nav-item active">
+                <i class="fa-solid fa-chart-simple"></i>
+                <span>Progress</span>
+            </a>
+            <a href="skills.html" class="nav-item">
+                <i class="fa-regular fa-star"></i>
+                <span>Skills</span>
+            </a>
+            <a href="calendar.html" class="nav-item">
+                <i class="fa-regular fa-calendar"></i>
+                <span>Calendar</span>
+            </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="motivation-card">
+                <div class="motivation-icon">
+                    <i class="fa-solid fa-seedling"></i>
+                </div>
+                <p>Stay consistent,<br>keep leveling up!</p>
+            </div>
+        </div>
+    </aside>
+
+    <main class="main progress-main">
+        <header class="top-header">
+            <button class="sidebar-toggle" id="sidebar-toggle" aria-label="Toggle sidebar">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <div class="welcome">
+                <h1>Your learning progress</h1>
+                <p>See how your consistency is building momentum.</p>
+            </div>
+            <div class="header-right">
+                <a href="settings.html" class="top-action-icon" aria-label="Settings">
+                    <i class="fa-solid fa-gear"></i>
+                </a>
+                <div class="user-menu">
+                    <div class="user-avatar">
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+                    <div class="user-info">
+                        <strong>Sarabesh</strong>
+                        <span>Student</span>
+                    </div>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+                <div class="notification">
+                    <i class="fa-regular fa-bell"></i>
+                </div>
+            </div>
+        </header>
+
+        <section class="progress-page-content">
+            <div class="progress-toolbar">
+
+                <div>
+                    <span class="section-kicker">Overview</span>
+                    <h2>Keep moving forward</h2>
+                </div>
+                <label class="period-select">
+                    <span>View</span>
+                    <select>
+                        <option>This Week</option>
+                        <option>This Month</option>
+                        <option>All Time</option>
+                    </select>
+                </label>
+            </div>
+
+            <div class="progress-summary-grid">
+                <article class="progress-stat card">
+                    <div class="progress-stat-icon blue"><i class="fa-solid fa-bullseye"></i></div>
+                    <span>Weekly completion</span>
+                    <strong>85%</strong>
+                    <small><i class="fa-solid fa-arrow-trend-up"></i> 12% from last week</small>
+                </article>
+                <article class="progress-stat card">
+                    <div class="progress-stat-icon green"><i class="fa-solid fa-clock"></i></div>
+                    <span>Focus time</span>
+                    <strong>12h 40m</strong>
+                    <small><i class="fa-solid fa-check"></i> Goal reached</small>
+                </article>
+                <article class="progress-stat card">
+                    <div class="progress-stat-icon violet"><i class="fa-solid fa-fire"></i></div>
+                    <span>Current streak</span>
+                    <strong>15 days</strong>
+                    <small><i class="fa-solid fa-bolt"></i> Personal best</small>
+                </article>
+            </div>
+
+            <div class="progress-main-grid">
+                <article class="progress-chart card">
+                    <div class="panel-heading">
+                        <div>
+                            <span class="section-kicker">Weekly activity</span>
+                            <h2>Study hours</h2>
+                        </div>
+                        <span class="chart-total">12h 40m</span>
+                    </div>
+                    <div class="bar-chart" aria-label="Study hours from Monday to Sunday">
+                        <div class="chart-line line-one"></div>
+                        <div class="chart-line line-two"></div>
+                        <div class="chart-line line-three"></div>
+                        <div class="bar-column"><span style="height: 42%"></span><small>Mon</small></div>
+                        <div class="bar-column"><span style="height: 64%"></span><small>Tue</small></div>
+                        <div class="bar-column"><span style="height: 51%"></span><small>Wed</small></div>
+                        <div class="bar-column"><span style="height: 78%"></span><small>Thu</small></div>
+                        <div class="bar-column"><span style="height: 66%"></span><small>Fri</small></div>
+                        <div class="bar-column"><span style="height: 88%"></span><small>Sat</small></div>
+                        <div class="bar-column"><span style="height: 30%"></span><small>Sun</small></div>
+                    </div>
+                </article>
+
+                <article class="completion-card card">
+                    <div class="panel-heading">
+                        <div>
+                            <span class="section-kicker">Goal progress</span>
+                            <h2>Weekly goals</h2>
+                        </div>
+                        <i class="fa-solid fa-list-check panel-muted-icon"></i>
+                    </div>
+                    <div class="weekly-speedometer-stack">
+                        <div class="weekly-speedometer" id="weekly-speedometer" aria-label="Weekly goals: 0 percent complete">
+                            <div class="weekly-speedometer-scale" aria-hidden="true">
+                                <span>0</span>
+                                <span>25</span>
+                                <span>50</span>
+                                <span>75</span>
+                                <span>100</span>
+                            </div>
+                            <div class="weekly-speedometer-needle" aria-hidden="true"></div>
+                            <div class="weekly-speedometer-hub" aria-hidden="true"></div>
+                        </div>
+                        <strong class="weekly-speedometer-value" id="weekly-progress-value">0%</strong>
+                        <span class="weekly-speedometer-label">complete</span>
+                    </div>
+                    <p>Great work. You are almost at your weekly target.</p>
+                </article>
+            </div>
+
+            <article class="goal-breakdown card">
+                <div class="panel-heading">
+                    <div>
+                        <span class="section-kicker">Breakdown</span>
+                        <h2>Goal details</h2>
+                    </div>
+                    <a href="schedule.html" class="text-link">Open schedule <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                <div class="goal-row">
+                    <div class="goal-label"><i class="fa-solid fa-book-open blue-text"></i><span>Study sessions<strong>8 of 10 completed</strong></span></div>
+                    <div class="goal-progress"><span style="width: 80%"></span></div><b>80%</b>
+                </div>
+                <div class="goal-row">
+                    <div class="goal-label"><i class="fa-solid fa-bullseye green-text"></i><span>Daily goals<strong>6 of 7 completed</strong></span></div>
+                    <div class="goal-progress"><span class="green-fill" style="width: 86%"></span></div><b>86%</b>
+                </div>
+                <div class="goal-row">
+                    <div class="goal-label"><i class="fa-solid fa-star violet-text"></i><span>Skills practiced<strong>5 of 6 completed</strong></span></div>
+                    <div class="goal-progress"><span class="violet-fill" style="width: 83%"></span></div><b>83%</b>
+                </div>
+            </article>
+        </section>
+
+        <footer class="footer">
+            <p>© 2026 Study with Sarab. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Contact Us</a>
+            </div>
+        </footer>
+    </main>
+</div>
+<script src="static/js/progress.js"></script>
+<script src="static/js/theme.js"></script>
+<script src="static/js/sidebar.js"></script>
+</body>
+</html>

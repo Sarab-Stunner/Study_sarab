@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Mode - Study with Sarab</title>
+
+    <link rel="stylesheet" href="static/css/style.css">
+    <link rel="stylesheet" href="static/css/study.css">
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+<div class="layout">
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            <div class="logo-icon">
+                <img src="images/Logo.png" alt="Study with Sarab logo">
+            </div>
+            <div class="logo-text">
+                Study with
+                <span>Sarab</span>
+            </div>
+        </div>
+
+        <nav class="navigation">
+            <a href="index.html" class="nav-item">
+                <i class="fa-solid fa-house"></i>
+                <span>Dashboard</span>
+            </a>
+            <a href="stud_mode.html" class="nav-item active">
+                <i class="fa-solid fa-book-open"></i>
+                <span>Study Mode</span>
+            </a>
+            <a href="schedule.html" class="nav-item">
+                <i class="fa-solid fa-bullseye"></i>
+                <span>Schedule</span>
+            </a>
+            <a href="progress.html" class="nav-item">
+                <i class="fa-solid fa-chart-simple"></i>
+                <span>Progress</span>
+            </a>
+            <a href="skills.html" class="nav-item">
+                <i class="fa-regular fa-star"></i>
+                <span>Skills</span>
+            </a>
+            <a href="calendar.html" class="nav-item">
+                <i class="fa-regular fa-calendar"></i>
+                <span>Calendar</span>
+            </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="motivation-card">
+                <div class="motivation-icon">
+                    <i class="fa-solid fa-seedling"></i>
+                </div>
+                <p>Stay consistent,<br>keep leveling up!</p>
+            </div>
+        </div>
+
+    </aside>
+
+    <main class="main study-main">
+
+        <header class="top-header">
+            <button class="sidebar-toggle" id="sidebar-toggle" aria-label="Toggle sidebar">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <div class="welcome">
+                <h1>Ready to focus?</h1>
+                <p>Keep your attention on today's study goal.</p>
+            </div>
+            <div class="header-right">
+                <div class="user-menu">
+                    <div class="user-avatar">
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+                    <div class="user-info">
+                        <strong>Sarabesh</strong>
+                        <span>Student</span>
+                    </div>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+                <div class="notification">
+                    <i class="fa-regular fa-bell"></i>
+                    <span class="notification-count">3</span>
+                </div>
+                <a href="settings.html" class="settings-icon" title="Settings">
+                    <i class="fa-solid fa-gear"></i>
+                </a>
+            </div>
+        </header>
+
+        <section class="study-content">
+
+            <div class="goal card">
+                <div>
+                    <span class="section-kicker">Today's Goal</span>
+                    <h2>Complete DSA Arrays</h2>
+                </div>
+                <i class="fa-solid fa-bullseye goal-icon"></i>
+            </div>
+
+            <div class="camera-container">
+                <img
+                    id="video-feed"
+                    alt="Live Detection Feed"
+                >
+
+    <div class="camera-placeholder" id="camera-placeholder">
+        <i class="fa-solid fa-video"></i>
+        <p>Focus Monitor</p>
+        <span>Click Start Session to begin monitoring</span>
+    </div>
+
+    <div id="phone-alert" class="hidden">
+        <i class="fa-solid fa-mobile-screen"></i>
+        Phone Detected! Please stay focused.
+    </div>
+
+    <div class="camera-label">
+        <i class="fa-solid fa-video"></i>
+        Focus monitor (YOLOv11)
+    </div>
+</div>
+
+            <div class="stats">
+                <div class="card stat-card">
+                    <i class="fa-solid fa-mobile-screen stat-icon"></i>
+                    <h3>Phone Status</h3>
+                    <p id="phone-status">No Phone</p>
+                </div>
+                <div class="card stat-card">
+                    <i class="fa-regular fa-clock stat-icon"></i>
+                    <h3>Focus Time</h3>
+                    <p id="focus-time">00:00:00</p>
+                </div>
+                <div class="card stat-card">
+                    <i class="fa-solid fa-mug-hot stat-icon"></i>
+                    <h3>Break Timer</h3>
+                    <p id="break-timer">15:00</p>
+                </div>
+                <div class="card stat-card">
+                    <i class="fa-solid fa-chart-line stat-icon"></i>
+                    <h3>Focus Score</h3>
+                    <p id="focus-score">100%</p>
+                </div>
+            </div>
+
+            <div class="study-lower">
+                <div class="events card">
+                    <div class="panel-heading">
+                        <h2>Recent Events</h2>
+                        <i class="fa-regular fa-clock"></i>
+                    </div>
+                    <ul id="events-list">
+                        <li class="event-empty">No events yet. Start a session to begin.</li>
+                    </ul>
+                </div>
+
+                <div class="buttons card">
+                    <h2>Session Controls</h2>
+                    <div class="button-row">
+                        <button id="start-btn" class="btn-start"><i class="fa-solid fa-play"></i> Start Session</button>
+                        <button id="pause-btn" class="btn-pause" disabled><i class="fa-solid fa-pause"></i> Pause</button>
+                        <button id="end-btn" class="btn-end" disabled><i class="fa-solid fa-stop"></i> End Session</button>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <footer class="footer">
+            <p>© 2026 Study with Sarab. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Contact Us</a>
+            </div>
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="static/js/stud_mode.js"></script>
+<script src="static/js/theme.js"></script>
+
+<script src="static/js/sidebar.js"></script>
+</body>
+</html>

@@ -1,0 +1,1319 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Study with Sarab - Schedule</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="static/css/style.css">
+    <link rel="stylesheet"
+          href="static/css/schedule.css">
+
+</head>
+
+
+<body>
+
+
+<div class="layout">
+
+
+    <!-- =========================================
+         SIDEBAR
+    ========================================= -->
+
+    <aside class="sidebar">
+
+
+        <!-- LOGO -->
+
+        <div class="logo">
+
+            <div class="logo-icon">
+
+                <img src="images/Logo.png" alt="Study with Sarab logo">
+
+            </div>
+
+            <div class="logo-text">
+
+                Study with
+
+                <span>Sarab</span>
+
+            </div>
+
+        </div>
+
+
+        <!-- NAVIGATION -->
+
+        <nav class="navigation">
+
+
+            <a href="index.html"
+               class="nav-item">
+
+                <i class="fa-solid fa-house"></i>
+
+                <span>
+                    Dashboard
+                </span>
+
+            </a>
+
+
+            <a href="stud_mode.html"
+               class="nav-item">
+
+                <i class="fa-solid fa-book-open"></i>
+
+                <span>
+                    Study Mode
+                </span>
+
+            </a>
+
+
+            <a href="schedule.html"
+               class="nav-item active">
+
+                <i class="fa-regular fa-calendar"></i>
+
+                <span>
+                    Schedule
+                </span>
+
+            </a>
+
+
+            <a href="progress.html"
+               class="nav-item">
+
+                <i class="fa-solid fa-chart-simple"></i>
+
+                <span>
+                    Progress
+                </span>
+
+            </a>
+
+
+            <a href="skills.html"
+               class="nav-item">
+
+                <i class="fa-regular fa-star"></i>
+
+                <span>
+                    Skills
+                </span>
+
+            </a>
+
+
+            <a href="calendar.html"
+               class="nav-item">
+
+                <i class="fa-regular fa-calendar"></i>
+
+                <span>
+                    Calendar
+                </span>
+
+            </a>
+
+
+        </nav>
+
+
+        <!-- SIDEBAR MESSAGE -->
+
+        <div class="sidebar-bottom">
+
+            <div class="motivation-card">
+
+
+                <div class="motivation-icon">
+
+                    <i class="fa-regular fa-calendar-days"></i>
+
+                </div>
+
+
+                <p>
+
+                    A little progress each day
+                    <br>
+
+                    adds up to big results!
+
+                </p>
+
+
+            </div>
+
+        </div>
+
+
+    </aside>
+
+
+
+    <!-- =========================================
+         MAIN CONTENT
+    ========================================= -->
+
+    <main class="main">
+
+        <!-- =====================================
+             HEADER
+        ====================================== -->
+
+        <header class="top-header">
+
+            <button class="sidebar-toggle" id="sidebar-toggle" aria-label="Toggle sidebar">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <div class="welcome">
+
+                <h1>
+                    Tabulated Schedule
+                </h1>
+
+                <p>
+                    Plan your time, master your skills.
+                </p>
+
+            </div>
+
+
+            <div class="header-right">
+
+                <a href="settings.html" class="top-action-icon" aria-label="Settings">
+                    <i class="fa-solid fa-gear"></i>
+                </a>
+
+                <div class="user-menu">
+                    <div class="user-avatar">
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+                    <div class="user-info">
+                        <strong>Sarabesh</strong>
+                        <span>Student</span>
+                    </div>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+
+                <div class="notification">
+                    <i class="fa-regular fa-bell"></i>
+                </div>
+
+            </div>
+
+
+        </header>
+
+
+
+        <!-- =====================================
+             SCHEDULE CONTAINER
+        ====================================== -->
+
+        <section class="schedule-section">
+
+
+            <!-- TOP CONTROLS -->
+
+            <div class="schedule-controls">
+
+
+                <button class="control-button active" id="week-view-button" type="button">
+
+                    <i class="fa-regular fa-calendar"></i>
+
+                    This Week
+
+                </button>
+
+
+                <button class="control-button" id="calendar-view-button" type="button">
+
+                    <i class="fa-regular fa-calendar-days"></i>
+
+                    Calendar View
+
+                </button>
+
+
+                <button class="filter-button">
+
+                    <i class="fa-solid fa-filter"></i>
+
+                </button>
+
+
+            </div>
+
+
+
+            <!-- =================================
+                 TABLE
+            ================================== -->
+
+            <div class="table-container">
+
+
+                <table class="schedule-table">
+
+
+                    <thead>
+
+                        <tr>
+
+                            <th>
+                                Day
+                            </th>
+
+                            <th>
+                                Date
+                            </th>
+
+                            <th>
+                                Time
+                            </th>
+
+                            <th>
+                                Task / Skill
+                            </th>
+
+                            <th>
+                                Category
+                            </th>
+
+                            <th>
+                                Status
+                            </th>
+
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody>
+
+
+                        <!-- MONDAY 1 -->
+
+                        <tr>
+
+                            <td>
+
+                                <span class="day monday">
+                                    Mon
+                                </span>
+
+                            </td>
+
+
+                            <td>
+
+                                <span class="date">
+
+                                    <i class="fa-regular fa-calendar"></i>
+
+                                    10 Aug
+
+                                </span>
+
+                            </td>
+
+
+                            <td>
+                                09:00 AM - 10:30 AM
+                            </td>
+
+
+                            <td>
+
+                                <div class="task">
+
+                                    <i class="fa-solid fa-code task-icon green"></i>
+
+                                    <span>
+                                        Python Programming
+                                    </span>
+
+                                </div>
+
+                            </td>
+
+
+                            <td>
+
+                                <span class="category programming">
+                                    Programming
+                                </span>
+
+                            </td>
+
+
+                            <td>
+
+                                <span class="status completed">
+
+                                    <i class="fa-solid fa-check"></i>
+
+                                    Completed
+
+                                </span>
+
+                            </td>
+
+                        </tr>
+
+
+
+                        <!-- MONDAY 2 -->
+
+                        <tr>
+
+                            <td>
+
+                                <span class="day monday">
+                                    Mon
+                                </span>
+
+                            </td>
+
+
+                            <td>
+
+                                <span class="date">
+
+                                    <i class="fa-regular fa-calendar"></i>
+
+                                    10 Aug
+
+                                </span>
+
+                            </td>
+
+
+                            <td>
+                                11:00 AM - 12:30 PM
+                            </td>
+
+
+                            <td>
+
+                                <div class="task">
+
+                                    <i class="fa-solid fa-database task-icon purple"></i>
+
+                                    <span>
+                                        SQL Basics
+                                    </span>
+
+                                </div>
+
+                            </td>
+
+
+                            <td>
+
+                                <span class="category database">
+                                    Database
+                                </span>
+
+                            </td>
+
+
+                            <td>
+
+                                <span class="status completed">
+
+                                    <i class="fa-solid fa-check"></i>
+
+                                    Completed
+
+                                </span>
+
+                            </td>
+
+                        </tr>
+
+
+
+                        <!-- MONDAY 3 -->
+
+                        <tr>
+
+                            <td>
+
+                                <span class="day monday">
+                                    Mon
+                                </span>
+
+                            </td>
+
+
+                            <td>
+
+                                <span class="date">
+
+                                    <i class="fa-regular fa-calendar"></i>
+
+                                    10 Aug
+
+                                </span>
+
+                            </td>
+
+
+                            <td>
+                                02:00 PM - 03:30 PM
+                            </td>
+
+
+                            <td>
+
+                                <div class="task">
+
+                                    <i class="fa-solid fa-brain task-icon orange"></i>
+
+                                    <span>
+                                        Data Structures
+                                    </span>
+
+                                </div>
+
+                            </td>
+
+
+                            <td>
+
+                                <span class="category dsa">
+                                    DSA
+                                </span>
+
+                            </td>
+
+
+                            <td>
+
+                                <span class="status progress">
+
+                                    <i class="fa-regular fa-clock"></i>
+
+                                    In Progress
+
+                                </span>
+
+                            </td>
+
+                        </tr>
+
+
+
+                        <!-- TUESDAY 1 -->
+
+                        <tr>
+
+                            <td>
+
+                                <span class="day tuesday">
+                                    Tue
+                                </span>
+
+                            </td>
+
+
+                            <td>
+
+                                <span class="date">
+
+                                    <i class="fa-regular fa-calendar"></i>
+
+                                    11 Aug
+
+                                </span>
+
+                            </td>
+
+
+                            <td>
+                                09:00 AM - 10:30 AM
+                            </td>
+
+
+                            <td>
+
+                                <div class="task">
+
+                                    <i class="fa-solid fa-globe task-icon orange"></i>
+
+                                    <span>
+                                        Web Development
+                                    </span>
+
+                                </div>
+
+                            </td>
+
+
+                            <td>
+
+                                <span class="category web">
+                                    Web Dev
+                                </span>
+
+                            </td>
+
+
+                            <td>
+
+                                <span class="status progress">
+
+                                    <i class="fa-regular fa-clock"></i>
+
+                                    In Progress
+
+                                </span>
+
+                            </td>
+
+                        </tr>
+
+
+
+                        <!-- TUESDAY 2 -->
+
+                        <tr>
+
+                            <td>
+
+                                <span class="day tuesday">
+                                    Tue
+                                </span>
+
+                            </td>
+
+
+                            <td>
+
+                                <span class="date">
+
+                                    <i class="fa-regular fa-calendar"></i>
+
+                                    11 Aug
+
+                                </span>
+
+                            </td>
+
+
+                            <td>
+                                11:00 AM - 12:30 PM
+                            </td>
+
+
+                            <td>
+
+                                <div class="task">
+
+                                    <i class="fa-solid fa-palette task-icon blue"></i>
+
+                                    <span>
+                                        UI/UX Design Basics
+                                    </span>
+
+                                </div>
+
+                            </td>
+
+
+                            <td>
+
+                                <span class="category design">
+                                    Design
+                                </span>
+
+                            </td>
+
+
+                            <td>
+
+                                <span class="status pending">
+
+                                    <i class="fa-solid fa-check"></i>
+
+                                    Pending
+
+                                </span>
+
+                            </td>
+
+                        </tr>
+
+
+
+                        <!-- WEDNESDAY 1 -->
+
+                        <tr>
+
+                            <td>
+
+                                <span class="day wednesday">
+                                    Wed
+                                </span>
+
+                            </td>
+
+
+                            <td>
+
+                                <span class="date">
+
+                                    <i class="fa-regular fa-calendar"></i>
+
+                                    12 Aug
+
+                                </span>
+
+                            </td>
+
+
+                            <td>
+                                09:00 AM - 10:30 AM
+                            </td>
+
+
+                            <td>
+
+                                <div class="task">
+
+                                    <i class="fa-brands fa-git-alt task-icon red"></i>
+
+                                    <span>
+                                        Git & GitHub
+                                    </span>
+
+                                </div>
+
+                            </td>
+
+
+                            <td>
+
+                                <span class="category tools">
+                                    Tools
+                                </span>
+
+                            </td>
+
+
+                            <td>
+
+                                <span class="status pending">
+
+                                    <i class="fa-solid fa-check"></i>
+
+                                    Pending
+
+                                </span>
+
+                            </td>
+
+                        </tr>
+
+
+
+                        <!-- WEDNESDAY 2 -->
+
+                        <tr>
+
+                            <td>
+
+                                <span class="day wednesday">
+                                    Wed
+                                </span>
+
+                            </td>
+
+
+                            <td>
+
+                                <span class="date">
+
+                                    <i class="fa-regular fa-calendar"></i>
+
+                                    12 Aug
+
+                                </span>
+
+                            </td>
+
+
+                            <td>
+                                11:00 AM - 12:30 PM
+                            </td>
+
+
+                            <td>
+
+                                <div class="task">
+
+                                    <i class="fa-solid fa-cloud task-icon blue"></i>
+
+                                    <span>
+                                        Cloud Fundamentals
+                                    </span>
+
+                                </div>
+
+                            </td>
+
+
+                            <td>
+
+                                <span class="category cloud">
+                                    Cloud
+                                </span>
+
+                            </td>
+
+
+                            <td>
+
+                                <span class="status pending">
+
+                                    <i class="fa-solid fa-check"></i>
+
+                                    Pending
+
+                                </span>
+
+                            </td>
+
+                        </tr>
+
+
+
+                        <!-- THURSDAY 1 -->
+
+                        <tr>
+
+                            <td>
+
+                                <span class="day thursday">
+                                    Thu
+                                </span>
+
+                            </td>
+
+
+                            <td>
+
+                                <span class="date">
+
+                                    <i class="fa-regular fa-calendar"></i>
+
+                                    13 Aug
+
+                                </span>
+
+                            </td>
+
+
+                            <td>
+                                09:00 AM - 10:30 AM
+                            </td>
+
+
+                            <td>
+
+                                <div class="task">
+
+                                    <i class="fa-solid fa-chart-line task-icon purple"></i>
+
+                                    <span>
+                                        Data Analysis (Excel)
+                                    </span>
+
+                                </div>
+
+                            </td>
+
+
+                            <td>
+
+                                <span class="category analytics">
+                                    Analytics
+                                </span>
+
+                            </td>
+
+
+                            <td>
+
+                                <span class="status pending">
+
+                                    <i class="fa-solid fa-check"></i>
+
+                                    Pending
+
+                                </span>
+
+                            </td>
+
+                        </tr>
+
+
+
+                        <!-- THURSDAY 2 -->
+
+                        <tr>
+
+                            <td>
+
+                                <span class="day thursday">
+                                    Thu
+                                </span>
+
+                            </td>
+
+
+                            <td>
+
+                                <span class="date">
+
+                                    <i class="fa-regular fa-calendar"></i>
+
+                                    13 Aug
+
+                                </span>
+
+                            </td>
+
+
+                            <td>
+                                11:00 AM - 12:30 PM
+                            </td>
+
+
+                            <td>
+
+                                <div class="task">
+
+                                    <i class="fa-solid fa-shield-halved task-icon green"></i>
+
+                                    <span>
+                                        Cyber Security Basics
+                                    </span>
+
+                                </div>
+
+                            </td>
+
+
+                            <td>
+
+                                <span class="category security">
+                                    Security
+                                </span>
+
+                            </td>
+
+
+                            <td>
+
+                                <span class="status pending">
+
+                                    <i class="fa-solid fa-check"></i>
+
+                                    Pending
+
+                                </span>
+
+                            </td>
+
+                        </tr>
+
+
+
+                        <!-- FRIDAY 1 -->
+
+                        <tr>
+
+                            <td>
+
+                                <span class="day friday">
+                                    Fri
+                                </span>
+
+                            </td>
+
+
+                            <td>
+
+                                <span class="date">
+
+                                    <i class="fa-regular fa-calendar"></i>
+
+                                    14 Aug
+
+                                </span>
+
+                            </td>
+
+
+                            <td>
+                                09:00 AM - 10:30 AM
+                            </td>
+
+
+                            <td>
+
+                                <div class="task">
+
+                                    <i class="fa-solid fa-bolt task-icon orange"></i>
+
+                                    <span>
+                                        Problem Solving Practice
+                                    </span>
+
+                                </div>
+
+                            </td>
+
+
+                            <td>
+
+                                <span class="category practice">
+                                    Practice
+                                </span>
+
+                            </td>
+
+
+                            <td>
+
+                                <span class="status pending">
+
+                                    <i class="fa-solid fa-check"></i>
+
+                                    Pending
+
+                                </span>
+
+                            </td>
+
+                        </tr>
+
+
+
+                        <!-- FRIDAY 2 -->
+
+                        <tr>
+
+                            <td>
+
+                                <span class="day friday">
+                                    Fri
+                                </span>
+
+                            </td>
+
+
+                            <td>
+
+                                <span class="date">
+
+                                    <i class="fa-regular fa-calendar"></i>
+
+                                    14 Aug
+
+                                </span>
+
+                            </td>
+
+
+                            <td>
+                                11:00 AM - 12:30 PM
+                            </td>
+
+
+                            <td>
+
+                                <div class="task">
+
+                                    <i class="fa-solid fa-book-open task-icon blue"></i>
+
+                                    <span>
+                                        Technical Reading
+                                    </span>
+
+                                </div>
+
+                            </td>
+
+
+                            <td>
+
+                                <span class="category learning">
+                                    Learning
+                                </span>
+
+                            </td>
+
+
+                            <td>
+
+                                <span class="status pending">
+
+                                    <i class="fa-solid fa-check"></i>
+
+                                    Pending
+
+                                </span>
+
+                            </td>
+
+                        </tr>
+
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <div class="schedule-calendar" id="schedule-calendar" hidden>
+                <div class="calendar-view-header">
+                    <div>
+                        <span class="calendar-kicker">Monthly view</span>
+                    <script>
+                        const weekViewButton = document.getElementById("week-view-button");
+                        const calendarViewButton = document.getElementById("calendar-view-button");
+                        const tableContainer = document.querySelector(".table-container");
+                        const scheduleCalendar = document.getElementById("schedule-calendar");
+
+                        function showScheduleView(view) {
+                            const showCalendar = view === "calendar";
+                            tableContainer.hidden = showCalendar;
+                            scheduleCalendar.hidden = !showCalendar;
+                            weekViewButton.classList.toggle("active", !showCalendar);
+                            calendarViewButton.classList.toggle("active", showCalendar);
+                        }
+
+                        weekViewButton.addEventListener("click", () => showScheduleView("week"));
+                        calendarViewButton.addEventListener("click", () => showScheduleView("calendar"));
+                    </script>
+
+                        <h2 id="schedule-calendar-title"></h2>
+                    </div>
+                    <div class="calendar-view-actions">
+                        <button type="button" id="schedule-prev-month" aria-label="Previous month"><i class="fa-solid fa-chevron-left"></i></button>
+                        <button type="button" id="schedule-today">Today</button>
+                        <button type="button" id="schedule-next-month" aria-label="Next month"><i class="fa-solid fa-chevron-right"></i></button>
+                    </div>
+                </div>
+
+                <div class="schedule-weekdays">
+                    <span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+                </div>
+
+                <div class="schedule-calendar-grid" id="schedule-calendar-grid"></div>
+
+                <script>
+                    const scheduleCalendarTitle = document.getElementById("schedule-calendar-title");
+                    const scheduleCalendarGrid = document.getElementById("schedule-calendar-grid");
+                    const schedulePrevMonth = document.getElementById("schedule-prev-month");
+                    const scheduleNextMonth = document.getElementById("schedule-next-month");
+                    const scheduleToday = document.getElementById("schedule-today");
+                    let scheduleCurrentDate = new Date();
+
+                    const scheduleEvents = [
+                        { date: "2026-08-19", title: "Focus review", type: "blue" },
+                        { date: "2026-08-20", title: "Study session", type: "green" },
+                        { date: "2026-08-22", title: "Skill practice", type: "violet" },
+                        { date: "2026-08-25", title: "Weekly review", type: "orange" },
+                        { date: "2026-08-28", title: "Monthly review", type: "blue" }
+                    ];
+
+                    function scheduleDateKey(year, month, day) {
+                        return `${year}-${String(month + 1).padStart(2, "0")}-${String(day).padStart(2, "0")}`;
+                    }
+
+                    function renderScheduleCalendar(date) {
+                        const year = date.getFullYear();
+                        const month = date.getMonth();
+                        const monthName = date.toLocaleString("default", { month: "long" });
+                        const firstDay = new Date(year, month, 1).getDay();
+                        const totalDays = new Date(year, month + 1, 0).getDate();
+                        const previousMonthDays = new Date(year, month, 0).getDate();
+                        const today = new Date();
+
+                        scheduleCalendarTitle.textContent = `${monthName} ${year}`;
+                        scheduleCalendarGrid.innerHTML = "";
+
+                        for (let index = firstDay - 1; index >= 0; index--) {
+                            const cell = document.createElement("div");
+                            cell.className = "schedule-day muted";
+                            cell.innerHTML = `<span>${previousMonthDays - index}</span>`;
+                            scheduleCalendarGrid.appendChild(cell);
+                        }
+
+                        for (let day = 1; day <= totalDays; day++) {
+                            const cell = document.createElement("div");
+                            const dateKey = scheduleDateKey(year, month, day);
+                            const dayEvents = scheduleEvents.filter(event => event.date === dateKey);
+                            cell.className = "schedule-day";
+
+                            if (day === today.getDate() && month === today.getMonth() && year === today.getFullYear()) {
+                                cell.classList.add("today");
+                            }
+
+                            cell.innerHTML = `<span>${day}</span>`;
+                            dayEvents.forEach(event => {
+                                cell.innerHTML += `<small class="schedule-event ${event.type}">${event.title}</small>`;
+                            });
+                            scheduleCalendarGrid.appendChild(cell);
+                        }
+
+                        const remaining = (7 - (scheduleCalendarGrid.children.length % 7)) % 7;
+                        for (let day = 1; day <= remaining; day++) {
+                            const cell = document.createElement("div");
+                            cell.className = "schedule-day muted";
+                            cell.innerHTML = `<span>${day}</span>`;
+                            scheduleCalendarGrid.appendChild(cell);
+                        }
+                    }
+
+                    schedulePrevMonth.addEventListener("click", () => {
+                        scheduleCurrentDate.setMonth(scheduleCurrentDate.getMonth() - 1);
+                        renderScheduleCalendar(scheduleCurrentDate);
+                    });
+
+                    scheduleNextMonth.addEventListener("click", () => {
+                        scheduleCurrentDate.setMonth(scheduleCurrentDate.getMonth() + 1);
+                        renderScheduleCalendar(scheduleCurrentDate);
+                    });
+
+                    scheduleToday.addEventListener("click", () => {
+                        scheduleCurrentDate = new Date();
+                        renderScheduleCalendar(scheduleCurrentDate);
+                    });
+
+                    renderScheduleCalendar(scheduleCurrentDate);
+
+                    setInterval(() => {
+                        const now = new Date();
+                        const viewingCurrentMonth = scheduleCurrentDate.getFullYear() === now.getFullYear() &&
+                            scheduleCurrentDate.getMonth() === now.getMonth();
+
+                        if (viewingCurrentMonth) {
+                            renderScheduleCalendar(scheduleCurrentDate);
+                        }
+                    }, 60000);
+                </script>
+            </div>
+
+
+        </section>
+
+
+
+        <!-- =====================================
+             TIP
+        ====================================== -->
+
+        <div class="tip-card">
+
+
+            <div class="tip-icon">
+
+                <i class="fa-regular fa-star"></i>
+
+            </div>
+
+
+            <p>
+
+                <strong>
+                    Tip:
+                </strong>
+
+                Stay consistent and take breaks.
+                Your future self will thank you!
+
+            </p>
+
+
+        </div>
+
+
+
+        <!-- =====================================
+             FOOTER
+        ====================================== -->
+
+        <footer class="footer">
+
+            <p>
+                © 2026 Study with Sarab. All rights reserved.
+            </p>
+
+
+            <div class="footer-links">
+
+                <a href="#">
+                    Privacy Policy
+                </a>
+
+                <a href="#">
+                    Terms of Service
+                </a>
+
+                <a href="#">
+                    Contact Us
+                </a>
+
+            </div>
+
+        </footer>
+
+
+    </main>
+
+
+</div>
+
+<script src="static/js/theme.js"></script>
+
+<script src="static/js/sidebar.js"></script>
+</body>
+
+</html>

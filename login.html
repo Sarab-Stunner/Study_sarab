@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Study with Sarab</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- Login CSS -->
+    <link rel="stylesheet" href="static/css/login.css">
+</head>
+
+<body>
+
+    <div class="login-page">
+
+        <!-- Background decoration -->
+        <div class="bg-shape shape-1"></div>
+        <div class="bg-shape shape-2"></div>
+
+        <div class="login-card">
+
+            <!-- Logo -->
+            <div class="login-logo">
+                <div class="logo-icon">
+                    <img src="images/Logo.png" alt="Study with Sarab logo">
+                </div>
+                <div class="logo-text">
+                    Study with
+                    <span>Sarab</span>
+                </div>
+            </div>
+
+            <h1>Welcome back</h1>
+            <p class="subtitle">Sign in to continue your learning journey</p>
+
+            <!-- Login Form -->
+            <form class="login-form" action="http://localhost:3000/login" method="post" id="loginForm">
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <div class="input-wrapper">
+                        <i class="fa-regular fa-envelope"></i>
+                        <input type="email"
+                               id="email"
+                               name="email"
+                               value="sarabesh@example.com"
+                               placeholder="Enter your email"
+                               required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <div class="input-wrapper">
+                        <i class="fa-solid fa-lock"></i>
+                        <input type="password"
+                               id="password"
+                               name="password"
+                               value="FSD_123sarab"
+                               placeholder="Enter your password"
+                               required>
+                        <i class="fa-solid fa-eye toggle-password" id="togglePassword"></i>
+                    </div>
+                </div>
+
+                <!-- Error Message -->
+                <div id="login-error" class="error-message"></div>
+
+                <div class="form-options">
+                    <label class="remember">
+                        <input type="checkbox" name="remember">
+                        <span>Remember me</span>
+                    </label>
+                    <a href="#" class="forgot-link">Forgot password?</a>
+                </div>
+
+                <button type="submit" class="login-btn">
+                    <i class="fa-solid fa-arrow-right-to-bracket"></i>
+                    Login
+                </button>
+            </form>
+
+            <div class="divider">
+                <span>or</span>
+            </div>
+
+            <p class="signup-text">
+                Don’t have an account?
+                <a href="register.html">Create Account</a>
+            </p>
+
+        </div>
+
+        <p class="footer-text">© 2026 Study with Sarab. All rights reserved.</p>
+
+    </div>
+
+<script>
+    // ===================== LOGIN VALIDATION =====================
+    document.getElementById("loginForm").addEventListener("submit", function(e) {
+        e.preventDefault();
+
+        const email = document.getElementById("email").value.trim();
+        const password = document.getElementById("password").value;
+        const errorBox = document.getElementById("login-error");
+
+        // Correct credentials for demo
+        const correctEmail = "sarabesh@example.com";
+        const correctPassword = "FSD_123sarab";
+
+        if (email === correctEmail && password === correctPassword) {
+            // Success
+            window.location.href = "index.html";
+        } else {
+            // Wrong credentials
+            errorBox.textContent = "Invalid email or password. Please try again.";
+        }
+    });
+
+    // ===================== SHOW / HIDE PASSWORD =====================
+    const togglePassword = document.getElementById("togglePassword");
+    const passwordInput = document.getElementById("password");
+
+    togglePassword.addEventListener("click", function () {
+        const type = passwordInput.getAttribute("type") === "password" ? "text" : "password";
+        passwordInput.setAttribute("type", type);
+
+        // Toggle the eye icon
+        this.classList.toggle("fa-eye");
+        this.classList.toggle("fa-eye-slash");
+    });
+</script>
+<script src="static/js/theme.js"></script>
+
+<script src="static/js/sidebar.js"></script>
+</body>
+</html>

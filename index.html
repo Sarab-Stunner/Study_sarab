@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Study with Sarab</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- Your CSS -->
+    <link rel="stylesheet" href="static/css/style.css">
+</head>
+
+<body>
+
+<div class="layout">
+
+    <!-- ================= SIDEBAR ================= -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            <div class="logo-icon">
+                <img src="images/Logo.png" alt="Study with Sarab logo">
+            </div>
+
+            <div class="logo-text">
+                Study with
+                <span>Sarab</span>
+            </div>
+
+        </div>
+
+
+        <nav class="navigation">
+
+            <a href="index.html" class="nav-item active">
+                <i class="fa-solid fa-house"></i>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="stud_mode.html" class="nav-item">
+                <i class="fa-solid fa-book-open"></i>
+                <span>Study Mode</span>
+            </a>
+
+            <a href="schedule.html" class="nav-item">
+                <i class="fa-solid fa-bullseye"></i>
+                <span>Schedule</span>
+            </a>
+
+            <a href="progress.html" class="nav-item">
+                <i class="fa-solid fa-chart-simple"></i>
+                <span>Progress</span>
+            </a>
+
+            <a href="skills.html" class="nav-item">
+                <i class="fa-regular fa-star"></i>
+                <span>Skills</span>
+            </a>
+
+            <a href="calendar.html" class="nav-item">
+                <i class="fa-regular fa-calendar"></i>
+                <span>Calendar</span>
+            </a>
+
+        </nav>
+
+
+        <div class="sidebar-bottom">
+
+            <div class="motivation-card">
+
+                <div class="motivation-icon">
+                    <i class="fa-solid fa-seedling"></i>
+                </div>
+
+                <p>
+                    Stay consistent,<br>
+                    keep leveling up!
+                </p>
+
+            </div>
+
+        </div>
+
+    </aside>
+
+
+    <!-- ================= MAIN ================= -->
+
+    <main class="main">
+
+               <!-- HERO -->
+
+        <section class="hero">
+
+            <div class="hero-left">
+
+                <div class="hero-icon">
+                    <img src="images/Logo.png" alt="Study with Sarab logo">
+                </div>
+
+                <div class="hero-title">
+                    Study with Sarab
+                </div>
+
+            </div>
+
+            <div class="user-menu">
+
+                <div class="user-avatar">
+                    <i class="fa-solid fa-user"></i>
+                </div>
+
+                <div class="user-info">
+
+                    <strong>Sarabesh</strong>
+
+                    <span>Student</span>
+
+                </div>
+
+                <i class="fa-solid fa-chevron-down"></i>
+
+            </div>
+
+        </section>
+
+        <!-- HEADER -->
+
+        <header class="top-header">
+
+            <button class="sidebar-toggle" id="sidebar-toggle" aria-label="Toggle sidebar">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <div class="welcome">
+
+                <h1>
+                    Welcome back, Sarabesh! 👋
+                </h1>
+
+                <p>
+                    Let's continue your learning journey.
+                </p>
+
+            </div>
+
+
+            <div class="header-right">
+
+                <a href="settings.html" class="top-action-icon" aria-label="Settings">
+                    <i class="fa-solid fa-gear"></i>
+                </a>
+
+                <div class="notification">
+
+                    <i class="fa-regular fa-bell"></i>
+
+                    <span class="notification-count">
+                        3
+                    </span>
+
+                </div>
+
+
+            </div>
+
+        </header>
+
+
+ 
+
+
+        <!-- DASHBOARD CARDS -->
+
+        <section class="dashboard-grid">
+
+
+            <!-- QUICK ACTIONS -->
+
+            <div class="quick-actions">
+
+
+                <a href="stud_mode.html" class="action-card">
+
+                    <div class="action-icon">
+                        <i class="fa-solid fa-book-open"></i>
+                    </div>
+
+                    <div class="action-content">
+
+                        <h3>Study Mode</h3>
+
+                        <p>
+                            Focus and study<br>
+                            without distractions.
+                        </p>
+
+                    </div>
+
+                    <div class="action-arrow">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </div>
+
+                </a>
+
+
+                <a href="schedule.html" class="action-card">
+
+                    <div class="action-icon">
+                        <i class="fa-solid fa-check"></i>
+                    </div>
+
+                    <div class="action-content">
+
+                        <h3>Check your plan</h3>
+
+                        <p>
+                            See today's tasks<br>
+                            and schedule.
+                        </p>
+
+                    </div>
+
+                    <div class="action-arrow">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </div>
+
+                </a>
+
+
+                <a href="skills.html" class="action-card">
+
+                    <div class="action-icon">
+                        <i class="fa-solid fa-lightbulb"></i>
+                    </div>
+
+                    <div class="action-content">
+
+                        <h3>
+                            Wanna learn<br>
+                            something new?
+                        </h3>
+
+                        <p>
+                            Explore new skills<br>
+                            and add to your list.
+                        </p>
+
+                    </div>
+
+                    <div class="action-arrow">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </div>
+
+                </a>
+
+
+                <a href="calendar.html" class="action-card">
+
+                    <div class="action-icon">
+                        <i class="fa-regular fa-calendar"></i>
+                    </div>
+
+                    <div class="action-content">
+
+                        <h3>Open Calendar</h3>
+
+                        <p>
+                            View your study days<br>
+                            and upcoming events.
+                        </p>
+
+                    </div>
+
+                    <div class="action-arrow">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </div>
+
+                </a>
+
+            </div>
+
+
+            <!-- STREAK -->
+
+            <div class="card streak-card">
+
+                <div class="streak-icon">
+                    <i class="fa-solid fa-book-open"></i>
+                </div>
+
+                <h3>Streak Count</h3>
+
+                <div class="streak-number">
+                    15
+                </div>
+
+                <p class="streak-message">
+                    You are consistent, keep it up! 🔥
+                </p>
+
+            </div>
+
+
+            <!-- PROGRESS -->
+
+            <div class="card progress-card">
+
+                <div class="card-header">
+
+                    <h2>Current Progress</h2>
+
+                    <div class="progress-actions">
+                        <select class="select" aria-label="Progress period">
+                            <option>Overall</option>
+                            <option>This Week</option>
+                            <option>This Month</option>
+                        </select>
+                        <button class="progress-refresh" id="progress-refresh" type="button" aria-label="Refresh progress" title="Refresh progress">
+                            <i class="fa-solid fa-rotate-right" aria-hidden="true"></i>
+                        </button>
+                    </div>
+
+                </div>
+
+
+                <div class="progress-content">
+
+                    <div class="speedometer-stack">
+                        <div class="speedometer" id="progress-speedometer" aria-label="Current progress: 0 percent">
+                            <div class="speedometer-scale" aria-hidden="true">
+                                <span>0</span>
+                                <span>25</span>
+                                <span>50</span>
+                                <span>75</span>
+                                <span>100</span>
+                            </div>
+                            <div class="speedometer-needle" aria-hidden="true">
+                                <span></span>
+                            </div>
+                            <div class="speedometer-hub" aria-hidden="true"></div>
+                        </div>
+                        <div class="progress-value" id="progress-value">0%</div>
+                    </div>
+
+                    <div class="progress-info">
+
+                        <h3>
+                            <br>
+
+                        
+                            Great going!
+                        </h3>
+
+                        <p>
+                            You've completed <span id="progress-summary">0%</span> of your
+                            weekly goals.
+                        </p>
+
+                        <a href="progress.html"
+                           class="progress-button">
+
+                            View Progress
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- RECENTLY LEARNED SKILLS -->
+
+        <section class="skills-section">
+
+            <div class="skills-header">
+
+                <h2>
+                    Recently Learnt Skills
+                </h2>
+
+                <a href="skills.html" class="view-all">
+
+                    View All
+
+                    <i class="fa-solid fa-chevron-right"></i>
+
+                </a>
+
+            </div>
+
+
+            <div class="skills-container">
+
+
+                <!-- RECENTLY LEARNT: Completed Skills -->
+
+                <div class="skill-card completed-card">
+
+                    <div class="skill-image">
+                        <i class="fa-brands fa-html5" aria-hidden="true"></i>
+                    </div>
+
+                    <h3>
+                        HTML &amp; CSS
+                    </h3>
+
+                    <span class="skill-level">
+                        Advanced • Completed
+                    </span>
+
+
+                </div>
+
+
+                <div class="skill-card completed-card">
+
+                    <div class="skill-image">
+                        <i class="fa-brands fa-git-alt" aria-hidden="true"></i>
+                    </div>
+
+                    <h3>
+                        Git &amp; GitHub
+                    </h3>
+
+                    <span class="skill-level">
+                        Advanced • Completed
+                    </span>
+
+
+
+                </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+
+        <footer class="footer">
+
+            <p>
+                © 2025 Study with Sarab. All rights reserved.
+            </p>
+
+            <div class="footer-links">
+
+                <a href="#">
+                    Privacy Policy
+                </a>
+
+                <a href="#">
+                    Terms of Service
+                </a>
+
+                <a href="#">
+                    Contact Us
+                </a>
+
+            </div>
+
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="static/js/dashboard.js"></script>
+<script src="static/js/theme.js"></script>
+<script src="static/js/sidebar.js"></script>
+</body>
+</html>

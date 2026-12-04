@@ -1,0 +1,1116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Study with Sarab - Skills</title>
+
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+
+    <!-- Google Font -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+
+    <!-- Shared app styles -->
+    <link rel="stylesheet" href="static/css/style.css">
+
+    <!-- Skills CSS -->
+
+    <link rel="stylesheet"
+          href="static/css/skills.css">
+
+</head>
+
+
+<body>
+
+
+<div class="layout">
+
+
+    <!-- ==================================================
+         SIDEBAR
+    =================================================== -->
+
+    <aside class="sidebar">
+
+
+        <!-- LOGO -->
+
+        <div class="logo">
+
+            <div class="logo-icon">
+
+                <img src="images/Logo.png" alt="Study with Sarab logo">
+
+            </div>
+
+            <div class="logo-text">
+
+                Study with
+
+                <span>Sarab</span>
+
+            </div>
+
+        </div>
+
+
+        <!-- NAVIGATION -->
+
+        <nav class="navigation">
+
+
+            <a href="index.html"
+               class="nav-item">
+
+                <i class="fa-solid fa-house"></i>
+
+                <span>
+                    Dashboard
+                </span>
+
+            </a>
+
+
+            <a href="stud_mode.html"
+               class="nav-item">
+
+                <i class="fa-solid fa-book-open"></i>
+
+                <span>
+                    Study Mode
+                </span>
+
+            </a>
+
+
+            <a href="schedule.html"
+               class="nav-item">
+
+                <i class="fa-regular fa-calendar"></i>
+
+                <span>
+                    Schedule
+                </span>
+
+            </a>
+
+
+
+
+
+            <a href="progress.html"
+               class="nav-item">
+
+                <i class="fa-solid fa-chart-simple"></i>
+
+                <span>
+                    Progress
+                </span>
+
+            </a>
+
+
+            <a href="skills.html"
+               class="nav-item active">
+
+                <i class="fa-regular fa-star"></i>
+
+                <span>
+                    Skills
+                </span>
+
+            </a>
+
+
+                        <a href="calendar.html"
+               class="nav-item">
+
+                <i class="fa-regular fa-calendar"></i>
+
+                <span>
+                    Calendar
+                </span>
+
+            </a>
+
+
+        </nav>
+
+
+        <!-- SIDEBAR BOTTOM -->
+
+        <div class="sidebar-bottom">
+
+            <div class="motivation-card">
+
+                <div class="motivation-icon">
+
+                    <i class="fa-regular fa-calendar-days"></i>
+
+                </div>
+
+                <p>
+
+                    A little progress each day
+                    <br>
+
+                    adds up to big results!
+
+                </p>
+
+            </div>
+
+        </div>
+
+
+    </aside>
+
+
+
+    <!-- ==================================================
+         MAIN CONTENT
+    =================================================== -->
+
+    <main class="main">
+
+        <!-- HEADER -->
+
+        <header class="top-header">
+
+            <button class="sidebar-toggle" id="sidebar-toggle" aria-label="Toggle sidebar">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <div class="welcome">
+
+                <h1>
+                    My Skills
+                </h1>
+
+                <p>
+                    Track your learning journey and build new skills.
+                </p>
+
+            </div>
+
+
+            <div class="header-right">
+
+                <a href="settings.html" class="top-action-icon" aria-label="Settings">
+                    <i class="fa-solid fa-gear"></i>
+                </a>
+
+                <div class="user-menu">
+                    <div class="user-avatar">
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+
+                    <div class="user-info">
+                        <strong>Sarabesh</strong>
+                        <span>Student</span>
+                    </div>
+
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+
+                <div class="notification-wrapper">
+                    <button class="notification-btn">
+                        <i class="fa-regular fa-bell"></i>
+                        <span class="notification-count">3</span>
+                    </button>
+                </div>
+
+            </div>
+
+        </header>
+
+
+
+        <!-- ==================================================
+             PAGE CONTENT
+        =================================================== -->
+
+        <section class="skills-content">
+
+            <section class="platforms-section card">
+                <div class="panel-heading">
+                    <div>
+                        <span class="section-kicker">Integrations</span>
+                        <h2>Connected Learning Platforms</h2>
+                    </div>
+                    <span class="demo-badge">Connected via API (Demo)</span>
+                </div>
+
+                <p class="platforms-desc">Connect your learning accounts to automatically fetch progress levels.</p>
+
+                <div class="platforms-grid">
+                    <div class="platform-card" data-platform="classroom">
+                        <div class="platform-info">
+                            <div class="platform-icon classroom"><i class="fa-solid fa-chalkboard-user"></i></div>
+                            <div><strong>Google Classroom</strong><span class="platform-status" id="status-classroom">Not Connected</span></div>
+                        </div>
+                        <button class="connect-btn" data-platform="classroom">Connect</button>
+                        <div class="platform-progress" id="progress-classroom" style="display:none;"><div class="mini-progress"><div class="mini-fill" style="width: 78%"></div></div><span>78% Complete</span></div>
+                    </div>
+                    <div class="platform-card" data-platform="moodle">
+                        <div class="platform-info">
+                            <div class="platform-icon moodle"><i class="fa-solid fa-graduation-cap"></i></div>
+                            <div><strong>Moodle</strong><span class="platform-status" id="status-moodle">Not Connected</span></div>
+                        </div>
+                        <button class="connect-btn" data-platform="moodle">Connect</button>
+                        <div class="platform-progress" id="progress-moodle" style="display:none;"><div class="mini-progress"><div class="mini-fill" style="width: 64%"></div></div><span>64% Complete</span></div>
+                    </div>
+                    <div class="platform-card" data-platform="nptel">
+                        <div class="platform-info">
+                            <div class="platform-icon nptel"><i class="fa-solid fa-book-open"></i></div>
+                            <div><strong>NPTEL / SWAYAM</strong><span class="platform-status" id="status-nptel">Not Connected</span></div>
+                        </div>
+                        <button class="connect-btn" data-platform="nptel">Connect</button>
+                        <div class="platform-progress" id="progress-nptel" style="display:none;"><div class="mini-progress"><div class="mini-fill" style="width: 51%"></div></div><span>51% Complete</span></div>
+                    </div>
+                    <div class="platform-card" data-platform="coursera">
+                        <div class="platform-info">
+                            <div class="platform-icon coursera"><i class="fa-solid fa-laptop-code"></i></div>
+                            <div><strong>Coursera</strong><span class="platform-status" id="status-coursera">Not Connected</span></div>
+                        </div>
+                        <button class="connect-btn" data-platform="coursera">Connect</button>
+                        <div class="platform-progress" id="progress-coursera" style="display:none;"><div class="mini-progress"><div class="mini-fill" style="width: 89%"></div></div><span>89% Complete</span></div>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- ==================================================
+                 TOP SUMMARY
+            =================================================== -->
+
+            <div class="skills-summary">
+
+
+                <!-- Total Skills -->
+
+                <div class="summary-card">
+
+                    <div class="summary-icon blue">
+
+                        <i class="fa-solid fa-layer-group"></i>
+
+                    </div>
+
+                    <div>
+
+                    <script src="static/js/progress.js"></script>
+                        <span>
+                            Total Skills
+                        </span>
+
+                        <strong>
+                            8
+                        </strong>
+
+                    </div>
+
+                </div>
+
+
+                <!-- In Progress -->
+
+                <div class="summary-card">
+
+                    <div class="summary-icon purple">
+
+                        <i class="fa-solid fa-spinner"></i>
+
+                    </div>
+
+                    <div>
+
+                        <span>
+                            In Progress
+                        </span>
+
+                        <strong>
+                            6
+                        </strong>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Completed -->
+
+                <div class="summary-card">
+
+                    <div class="summary-icon green">
+
+                        <i class="fa-solid fa-check"></i>
+
+                    </div>
+
+                    <div>
+
+                        <span>
+                            Completed
+                        </span>
+
+                        <strong>
+                            2
+                        </strong>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Average -->
+
+                <div class="summary-card">
+
+                    <div class="summary-icon orange">
+
+                        <i class="fa-solid fa-chart-line"></i>
+
+                    </div>
+
+                    <div>
+
+                        <span>
+                            Average Progress
+                        </span>
+
+                        <strong>
+                            72%
+                        </strong>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- ==================================================
+                 SKILLS HEADER
+            =================================================== -->
+
+            <div class="section-header">
+
+
+                <div>
+
+                    <h2>
+                        Skills in Progress
+                    </h2>
+
+                    <p>
+                        Continue learning and improve your expertise.
+                    </p>
+
+                </div>
+
+
+                <button class="add-skill-button">
+
+                    <i class="fa-solid fa-plus"></i>
+
+                    Add Skill
+
+                </button>
+
+
+            </div>
+
+
+
+            <!-- ==================================================
+                 SKILLS GRID
+            =================================================== -->
+
+            <div class="skills-grid">
+
+
+                <!-- ==================================================
+                     PYTHON
+                =================================================== -->
+
+                <div class="skill-card">
+
+
+                    <div class="skill-card-top">
+
+
+                        <div class="skill-icon python">
+
+                            <i class="fa-brands fa-python"></i>
+
+                        </div>
+
+
+                        <span class="skill-status progress">
+                            In Progress
+                        </span>
+
+
+                    </div>
+
+
+                    <h3>
+                        Python
+                    </h3>
+
+
+                    <p class="skill-category">
+                        Programming
+                    </p>
+
+
+                    <div class="progress-label">
+
+                        <span>
+                            Progress
+                        </span>
+
+                        <strong>
+                            90%
+                        </strong>
+
+                    </div>
+
+
+                    <div class="progress-track">
+
+                        <div class="progress-fill python-progress">
+                        </div>
+
+                    </div>
+
+
+                    <div class="skill-footer">
+
+                        <span>
+                            Advanced
+                        </span>
+
+                        <span>
+                            18 / 20 topics
+                        </span>
+
+                    </div>
+
+
+                </div>
+
+
+
+                <!-- ==================================================
+                     FULL STACK
+                =================================================== -->
+
+                <div class="skill-card">
+
+
+                    <div class="skill-card-top">
+
+
+                        <div class="skill-icon web">
+
+                            <i class="fa-solid fa-code"></i>
+
+                        </div>
+
+
+                        <span class="skill-status progress">
+                            In Progress
+                        </span>
+
+
+                    </div>
+
+
+                    <h3>
+                        Full Stack Development
+                    </h3>
+
+
+                    <p class="skill-category">
+                        Web Development
+                    </p>
+
+
+                    <div class="progress-label">
+
+                        <span>
+                            Progress
+                        </span>
+
+                        <strong>
+                            75%
+                        </strong>
+
+                    </div>
+
+
+                    <div class="progress-track">
+
+                        <div class="progress-fill web-progress">
+                        </div>
+
+                    </div>
+
+
+                    <div class="skill-footer">
+
+                        <span>
+                            Intermediate
+                        </span>
+
+                        <span>
+                            15 / 20 topics
+                        </span>
+
+                    </div>
+
+
+                </div>
+
+
+
+                <!-- ==================================================
+                     SQL
+                =================================================== -->
+
+                <div class="skill-card">
+
+
+                    <div class="skill-card-top">
+
+
+                        <div class="skill-icon sql">
+
+                            <i class="fa-solid fa-database"></i>
+
+                        </div>
+
+
+                        <span class="skill-status progress">
+                            In Progress
+                        </span>
+
+
+                    </div>
+
+
+                    <h3>
+                        SQL
+                    </h3>
+
+
+                    <p class="skill-category">
+                        Database
+                    </p>
+
+
+                    <div class="progress-label">
+
+                        <span>
+                            Progress
+                        </span>
+
+                        <strong>
+                            65%
+                        </strong>
+
+                    </div>
+
+
+                    <div class="progress-track">
+
+                        <div class="progress-fill sql-progress">
+                        </div>
+
+                    </div>
+
+
+                    <div class="skill-footer">
+
+                        <span>
+                            Intermediate
+                        </span>
+
+                        <span>
+                            13 / 20 topics
+                        </span>
+
+                    </div>
+
+
+                </div>
+
+
+
+                <!-- ==================================================
+                     RESEARCH
+                =================================================== -->
+
+                <div class="skill-card">
+
+
+                    <div class="skill-card-top">
+
+
+                        <div class="skill-icon research">
+
+                            <i class="fa-solid fa-microscope"></i>
+
+                        </div>
+
+
+                        <span class="skill-status progress">
+                            In Progress
+                        </span>
+
+
+                    </div>
+
+
+                    <h3>
+                        Research Methodology
+                    </h3>
+
+
+                    <p class="skill-category">
+                        Research
+                    </p>
+
+
+                    <div class="progress-label">
+
+                        <span>
+                            Progress
+                        </span>
+
+                        <strong>
+                            55%
+                        </strong>
+
+                    </div>
+
+
+                    <div class="progress-track">
+
+                        <div class="progress-fill research-progress">
+                        </div>
+
+                    </div>
+
+
+                    <div class="skill-footer">
+
+                        <span>
+                            Beginner
+                        </span>
+
+                        <span>
+                            11 / 20 topics
+                        </span>
+
+                    </div>
+
+
+                </div>
+
+
+
+                <!-- ==================================================
+                     REDIS
+                =================================================== -->
+
+                <div class="skill-card">
+
+
+                    <div class="skill-card-top">
+
+
+                        <div class="skill-icon redis">
+
+                            <i class="fa-solid fa-database"></i>
+
+                        </div>
+
+
+                        <span class="skill-status progress">
+                            In Progress
+                        </span>
+
+
+                    </div>
+
+
+                    <h3>
+                        Redis
+                    </h3>
+
+
+                    <p class="skill-category">
+                        Database & Caching
+                    </p>
+
+
+                    <div class="progress-label">
+
+                        <span>
+                            Progress
+                        </span>
+
+                        <strong>
+                            45%
+                        </strong>
+
+                    </div>
+
+
+                    <div class="progress-track">
+
+                        <div class="progress-fill redis-progress">
+                        </div>
+
+                    </div>
+
+
+                    <div class="skill-footer">
+
+                        <span>
+                            Beginner
+                        </span>
+
+                        <span>
+                            9 / 20 topics
+                        </span>
+
+                    </div>
+
+
+                </div>
+
+
+
+                <!-- ==================================================
+                     FLUTTER
+                =================================================== -->
+
+                <div class="skill-card">
+
+
+                    <div class="skill-card-top">
+
+
+                        <div class="skill-icon flutter">
+
+                            <i class="fa-solid fa-mobile-screen-button"></i>
+
+                        </div>
+
+
+                        <span class="skill-status progress">
+                            In Progress
+                        </span>
+
+
+                    </div>
+
+
+                    <h3>
+                        Flutter
+                    </h3>
+
+
+                    <p class="skill-category">
+                        Mobile Development
+                    </p>
+
+
+                    <div class="progress-label">
+
+                        <span>
+                            Progress
+                        </span>
+
+                        <strong>
+                            40%
+                        </strong>
+
+                    </div>
+
+
+                    <div class="progress-track">
+
+                        <div class="progress-fill flutter-progress">
+                        </div>
+
+                    </div>
+
+
+                    <div class="skill-footer">
+
+                        <span>
+                            Beginner
+                        </span>
+
+                        <span>
+                            8 / 20 topics
+                        </span>
+
+                    </div>
+
+
+                </div>
+
+
+
+                <!-- ==================================================
+                     HTML CSS
+                =================================================== -->
+
+                <div class="skill-card completed-card">
+
+
+                    <div class="skill-card-top">
+
+
+                        <div class="skill-icon html">
+
+                            <i class="fa-brands fa-html5"></i>
+
+                        </div>
+
+
+                        <span class="skill-status completed">
+                            Completed
+                        </span>
+
+
+                    </div>
+
+
+                    <h3>
+                        HTML & CSS
+                    </h3>
+
+
+                    <p class="skill-category">
+                        Web Development
+                    </p>
+
+
+                    <div class="progress-label">
+
+                        <span>
+                            Progress
+                        </span>
+
+                        <strong>
+                            100%
+                        </strong>
+
+                    </div>
+
+
+                    <div class="progress-track">
+
+                        <div class="progress-fill full-progress">
+                        </div>
+
+                    </div>
+
+
+                    <div class="skill-footer">
+
+                        <span>
+                            Advanced
+                        </span>
+
+                        <span>
+                            20 / 20 topics
+                        </span>
+
+                    </div>
+
+
+                </div>
+
+
+
+                <!-- ==================================================
+                     GIT
+                =================================================== -->
+
+                <div class="skill-card completed-card">
+
+
+                    <div class="skill-card-top">
+
+
+                        <div class="skill-icon git">
+
+                            <i class="fa-brands fa-git-alt"></i>
+
+                        </div>
+
+
+                        <span class="skill-status completed">
+                            Completed
+                        </span>
+
+
+                    </div>
+
+
+                    <h3>
+                        Git & GitHub
+                    </h3>
+
+
+                    <p class="skill-category">
+                        Development Tools
+                    </p>
+
+
+                    <div class="progress-label">
+
+                        <span>
+                            Progress
+                        </span>
+
+                        <strong>
+                            100%
+                        </strong>
+
+                    </div>
+
+
+                    <div class="progress-track">
+
+                        <div class="progress-fill full-progress">
+                        </div>
+
+                    </div>
+
+
+                    <div class="skill-footer">
+
+                        <span>
+                            Advanced
+                        </span>
+
+                        <span>
+                            20 / 20 topics
+                        </span>
+
+                    </div>
+
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- ==================================================
+                 LEARNING TIP
+            =================================================== -->
+
+            <div class="learning-tip">
+
+
+                <div class="tip-icon">
+
+                    <i class="fa-regular fa-lightbulb"></i>
+
+                </div>
+
+
+                <div>
+
+                    <h3>
+                        Keep building your skills!
+                    </h3>
+
+                    <p>
+                        Consistent practice is the key to mastering
+                        any skill. Focus on one topic at a time and
+                        keep making progress.
+                    </p>
+
+                </div>
+
+
+            </div>
+
+
+        </section>
+
+
+
+        <!-- FOOTER -->
+
+        <footer class="footer">
+
+            <p>
+                © 2026 Study with Sarab. All rights reserved.
+            </p>
+
+
+            <div class="footer-links">
+
+                <a href="#">
+                    Privacy Policy
+                </a>
+
+                <a href="#">
+                    Terms of Service
+                </a>
+
+                <a href="#">
+                    Contact Us
+                </a>
+
+            </div>
+
+        </footer>
+
+
+    </main>
+
+
+</div>
+
+<script src="static/js/theme.js"></script>
+<script src="static/js/sidebar.js"></script>
+</body>
+
+</html>

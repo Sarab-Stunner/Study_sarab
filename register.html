@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Study with Sarab</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="static/css/register.css">
+</head>
+
+<body>
+
+    <div class="register-page">
+
+        <div class="bg-shape shape-1"></div>
+        <div class="bg-shape shape-2"></div>
+
+        <div class="register-card">
+
+            <!-- Logo -->
+            <div class="register-logo">
+                <div class="logo-icon">
+                    <img src="images/Logo.png" alt="Study with Sarab logo">
+                </div>
+                <div class="logo-text">
+                    Study with
+                    <span>Sarab</span>
+                </div>
+            </div>
+
+            <h1>Create Account</h1>
+            <p class="subtitle">Join Study with Sarab and start your learning journey</p>
+
+            <!-- Registration Form -->
+            <form class="register-form" action="http://localhost:3000/register" method="post">
+
+                <div class="form-group">
+                    <label for="fullname">Full Name</label>
+                    <div class="input-wrapper">
+                        <i class="fa-regular fa-user"></i>
+                        <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <div class="input-wrapper">
+                        <i class="fa-regular fa-envelope"></i>
+                        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+    <label for="password">Password</label>
+    <div class="input-wrapper">
+        <i class="fa-solid fa-lock"></i>
+        <input type="password" id="password" name="password" 
+               placeholder="Create a strong password" required>
+    </div>
+    <div id="password-error" class="error-message"></div>
+</div>
+
+<div class="form-group">
+    <label for="confirm-password">Confirm Password</label>
+    <div class="input-wrapper">
+        <i class="fa-solid fa-lock"></i>
+        <input type="password" id="confirm-password" name="confirm-password" 
+               placeholder="Confirm your password" required>
+    </div>
+    <div id="confirm-error" class="error-message"></div>
+</div>
+
+                <button type="submit" class="register-btn">
+                    <i class="fa-solid fa-user-plus"></i>
+                    Create Account
+                </button>
+            </form>
+
+            <p class="login-text">
+                Already have an account?
+                <a href="login.html">Login</a>
+            </p>
+
+        </div>
+
+        <p class="footer-text">© 2026 Study with Sarab. All rights reserved.</p>
+
+    </div>
+<script>
+document.querySelector(".register-form").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    const password = document.getElementById("password").value;
+    const confirm  = document.getElementById("confirm-password").value;
+    const passError = document.getElementById("password-error");
+    const confError = document.getElementById("confirm-error");
+    const passInput = document.getElementById("password");
+    const confInput = document.getElementById("confirm-password");
+
+    // Reset
+    passError.textContent = "";
+    confError.textContent = "";
+    passInput.classList.remove("invalid", "valid");
+    confInput.classList.remove("invalid", "valid");
+
+    let isValid = true;
+
+    // Password strength check
+    const strongPassword = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&#^()_+\-=\[\]{};':"\\|,.<>\/?]).{8,}$/;
+
+    if (!strongPassword.test(password)) {
+        passError.textContent = "Password must be at least 8 characters and include uppercase, lowercase, number & special character.";
+        passInput.classList.add("invalid");
+        isValid = false;
+    } else {
+        passInput.classList.add("valid");
+    }
+
+    // Confirm password check
+    if (password !== confirm) {
+        confError.textContent = "Passwords do not match.";
+        confInput.classList.add("invalid");
+        isValid = false;
+    } else if (confirm.length > 0) {
+        confInput.classList.add("valid");
+    }
+
+    if (isValid) {
+        // All good → go to login page (or later send to backend)
+        window.location.href = "login.html";
+    }
+});
+</script>
+<script src="static/js/theme.js"></script>
+<script src="static/js/sidebar.js"></script>
+</body>
+</html>
